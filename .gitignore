@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+backend/app/data/
+backend/app/uploads/
+backend/app/outputs/
+backend/app/tmp/
